@@ -119,15 +119,15 @@ därför enbart text och struktur.
 - [Typst](https://github.com/typst/typst) 0.15 eller senare
 - `poppler-utils` (för `pdftotext`, används av `make verify`)
 - GNU Make och bash
-- Typsnittet **Carlito**. Om Carlito saknas används Liberation Sans, och saknas
+- Typsnittet **IBM Plex Sans**. Saknas det används Carlito och därefter Liberation Sans, och saknas
   även det använder Typst sitt inbyggda typsnitt. Radbrytning och sidfall blir
   då annorlunda, och bygget är då inte jämförbart med en utgåva byggd med
-  Carlito.
+  IBM Plex Sans.
 
 Installation på Debian/Ubuntu:
 
 ```sh
-sudo apt install poppler-utils fonts-crosextra-carlito
+sudo apt install poppler-utils fonts-ibm-plex
 # Typst installeras t.ex. med:
 cargo install --locked typst-cli
 # eller via nedladdad binär från https://github.com/typst/typst/releases
@@ -137,7 +137,7 @@ På macOS med Homebrew:
 
 ```sh
 brew install typst poppler
-brew install --cask font-carlito
+brew install --cask font-ibm-plex-sans
 ```
 
 ### Bygg hela artikeln

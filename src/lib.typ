@@ -10,7 +10,7 @@
 // behöver vänja om ögat:
 //   satsyta            A4, vänstermarginal 63,864 pt, högermarginal 57,6 pt,
 //                      överkant 94,58 pt, underkant 70,87 pt
-//   brödtext           Carlito 11 pt (metriskt kompatibel med Calibri)
+//   brödtext           IBM Plex Sans 11 pt (Carlito som reserv)
 //   avsnittsrubrik     13 pt fet, satt som "N  Rubrik"
 //   underrubrik        11 pt fet
 //   fotnoter           9 pt, löpande numrering genom hela dokumentet
@@ -30,7 +30,7 @@
 // Konstanter
 // ---------------------------------------------------------------------------
 
-#let brodfont = ("Carlito", "Liberation Sans", "DejaVu Sans")
+#let brodfont = ("IBM Plex Sans", "Carlito", "Liberation Sans", "DejaVu Sans")
 
 #let brodstorlek = 11pt // brödtext
 #let avsnittsstorlek = 13pt // avsnittsrubrik
