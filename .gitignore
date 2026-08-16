@@ -1,0 +1,9 @@
+# Tillfälliga byggfiler
+.build/
+
+# Fristående komponentbyggen är arbetsartefakter, inte utgåvor.
+dist/komponenter/
+
+# Redigerarfiler
+*~
+.DS_Store
